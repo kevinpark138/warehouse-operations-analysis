@@ -24,7 +24,7 @@ A raw regression estimates a **0.090 percentage point decrease** in defect rate 
 **Decision:** Test a brief verification step on complex night orders before changing targets. Randomize comparable shifts within site and week, track defects per 1,000 packages, and monitor good packages per labor hour and paid labor costs. Check sample size and select tolerances in advance. No intervention or savings were measured.
 
 ## Reproduce
-1. Extract the ZIP. Open Warehouse.Rproj in RStudio. Use a fresh session.
+1. Clone this repository, or select Code > Download ZIP on GitHub and extract it. Open Warehouse.Rproj in RStudio. Use a fresh session.
 2. Run `source("run.R")` in the console. First run needs internet if ggplot2 is absent. It installs missing chart dependencies in a project-local .Rlib folder.
 3. Check the console for Finished. The three scripts regenerate shifts.csv and the results folder, replacing generated files. Keep personal datasets elsewhere. The narrative and standalone report describe the bundled seed only.
 4. Open Warehouse_Report.html in a browser. For a quick audit, compare results/exclusions.csv with shifts.csv using id. Duplicate exclusions share an ID with a retained row.
