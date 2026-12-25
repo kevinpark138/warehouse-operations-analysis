@@ -1,0 +1,2 @@
+# Keep the bundled HTML report out of GitHub's language stats
+Warehouse_Report.html linguist-documentation
