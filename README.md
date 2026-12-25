@@ -1,5 +1,5 @@
 # Warehouse productivity and quality | R case study
-**Kevin Park ? Simulated data ? R and ggplot2**
+**Kevin Park · Simulated data · R and ggplot2**
 
 Should managers raise throughput targets? I compared output, defects and direct labor expense across three fictional fulfillment sites. The central lesson is how order mix can distort comparisons.
 
